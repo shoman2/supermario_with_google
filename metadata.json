@@ -1,0 +1,6 @@
+{
+  "name": "Super Mario Clone",
+  "description": "A basic Super Mario Bros clone built with React and HTML5 Canvas canvas. Features running, jumping, block collisions, and a scrolling camera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
